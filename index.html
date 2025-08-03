@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ProDigy Stopwatch</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">STOPWATCH</h1>
+    <p class="company">ProDigy Infotech</p>
+    <div class="time" id="display">00:00.00</div>
+    <p id="status">Stopped</p>
+
+    <div class="button-box">
+      <button class="btn green" id="startBtn">
+        <i class="fas fa-play"></i> Start
+      </button>
+      <button class="btn orange" id="pauseBtn">
+        <i class="fas fa-pause"></i> Pause
+      </button>
+      <button class="btn red" id="resetBtn">
+        <i class="fas fa-redo"></i> Reset
+      </button>
+      <button class="btn purple" id="lapBtn">
+        <i class="fas fa-stopwatch"></i> Lap
+      </button>
+    </div>
+
+    <ul id="laps"></ul>
+  </div>
+  
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>
